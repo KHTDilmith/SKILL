@@ -1,0 +1,1320 @@
+ start
+
+○ Thought for 13.0s (Mandatory ten-stage workflow triggered by user prompt, enforcing strict gate...)
+● Explored 1 file (SKILL.md)
+● Ran (Get-ChildItem -Force  Select-Object Name, Mode, LastWriteTime)
+● Explored 1 file (workflow-intake.md) (ctrl+o to expand)
+
+
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    🎬 SINHALA MOTIVATION STUDIO · STAGE 110
+    [█░░░░░░░░░] 10%    ⏳ Est. time left (this step)  1 min
+    ▶ Current Step Selecting video format
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Which format do you want for this video 169 (Horizontal  YouTube Long-Form) or 916 (Vertical 
+  Shorts, Reels, TikTok)
+
+────────────────────────────────────────────────────────────
+ 16 9
+
+
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    🎬 SINHALA MOTIVATION STUDIO · STAGE 210
+    [██░░░░░░░░] 20%    ⏳ Est. time left (this step) ~1–2 min
+    ▶ Current Step Listening to your story idea (`169` Horizontal)
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Got it — 169 Horizontal (YouTube Long-Form) is locked in!
+
+  Please share the story idea on your mind. You can explain it however you like — in Sinhala,
+  English, Singlish, voice-note transcript, or rough bullet points — and include any characters,
+  places, moments, or message you want in it.
+
+────────────────────────────────────────────────────────────
+ CUsersKHThiDownloadsWhatsApp Ptt 2026-12-02 at 06.34.51 (2).ogg
+
+● Explored 1 file (WhatsApp Ptt 2026-12-02 at 06.34.51 (2).ogg) (ctrl+o to expand)
+
+▸ Thought for 28s, 2.7k tokens
+
+
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    🎬 SINHALA MOTIVATION STUDIO · STAGE 210
+    [██░░░░░░░░] 20%    ⏳ Est. time left (this step) ~1 min
+    ▶ Current Step Confirming your story summary & elements (`169`)
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  I listened to your voice note carefully! Here is the complete summary of your story and the
+  elements you mentioned
+  ──────
+  📖 Clean Story Summary
+
+  1. Opening Hook Question
+      • The video opens with the question හැමෝම සතුටු කරන්න ගිය ඇයගේ ජීවිතයට අවසානයේ මොකද වුණේ (What happened
+      in the end to the life of the girl who tried to make everyone happy)
+  2. Part 1 — Introducing Nethmi & The Present Turning Point
+      • Introduces Nethmi, a kind, helpful young woman who is always the first to check in and help
+      whenever family or friends have a problem.
+      • One day, something happens that completely changes her life. She goes into her bedroom,
+      closes the door, and ignores her ringing phone even as friends and family keep calling.
+      • Sitting on her bed, she thinks මම හැමෝම වෙනුවෙන් මෙච්චර දේවල් කරනවා... ඒත් මටම මාව අවශ්‍ය වුණ වෙලාවේ කවුරුවත්
+      නැත්තේ ඇයි
+      • The story transitions into her past to explain how she reached this point.
+  3. Part 2 — Flashback The Habit of Always Saying Yes
+      • Nethmi is organized and follows a daily schedule, yet whenever people ask for favors, she
+      never says no.
+      • First, her best friend Amaya calls asking for help with a task the next day. Despite having
+      a lot of her own work, Nethmi agrees (හරි අනේ, මම ඒක කරන්නම්).
+      • The next day at her office, her colleaguefriend Sanduni asks Nethmi to finish part of her
+      office work because she has to step out urgently. Again, despite her own workload, Nethmi
+      agrees (හරි, මම බලන්නම්).
+      • Over time, everyone takes it for granted that Nethmi will help anytime — yet nobody ever
+      asks if she is tired or needs help. Nethmi stays silent out of two fears that saying no
+      will make others think badly of her, or push them away.
+  4. Part 3 — The Crisis Father's Illness & Standing Alone
+      • Weeks later, Nethmi's father falls ill at home and has to be taken to the hospital. Since
+      it's only Nethmi and her father living together at home, she genuinely needs a friend's
+      support.
+      • Stepping outside the hospital ward, Nethmi calls Amaya for help. After a brief silence,
+      Amaya refuses, saying she has too much work.
+      • Nethmi then calls Sanduni, who also says she can't come today and suggests another day.
+      • Speechless, Nethmi hangs up and sits alone on a chairbench outside the hospital ward,
+      remembering all the years she sacrificed her own time and needs for others — only to be left
+      alone when she needed someone.
+  5. Part 4 — The Wisdom of Her Former School Teacher
+      • While sitting alone outside the hospital, Nethmi's former school teacher walks by, notices
+      her, and gently asks why she is there alone.
+      • Nethmi opens up about everything and asks මැඩම්, මම හැමෝටම හොඳ කෙනෙක් වෙන්න උත්සාහ කළා. ඒත් ඇයි මටම මෙහෙම
+      වෙන්නේ
+      • Her teacher tells her helping others isn't wrong, but forgetting your own life to please
+      everyone is. Because Nethmi always said yes, people assumed she was always available — she
+      never once showed them that she has limits (boundaries).
+      • Nethmi falls silent, deeply moved by these words.
+  6. Part 5 — Quiet Transformation & Healthy Boundaries
+      • After bringing her father back home from the hospital, Nethmi doesn't become cold or stop
+      caring — she still helps others and fulfills her responsibilities.
+      • However, she changes one thing she speaks honestly when she cannot do something, sets aside
+      time to rest, and prioritizes what she truly needs when making life decisions.
+      • Later, while getting ready for work, Amaya calls again asking Nethmi to finish an urgent
+      document for her because she's busy. Nethmi smiles warmly and calmly says no for tomorrow
+      since she has her own work, offering to help another day if she can — not out of anger or
+      revenge, but out of self-respect.
+  7. Part 6 — Direct Closing Message & Outro
+      • Direct reflection to the viewer Are you like Nethmi Making others happy is good, but never
+      sacrifice your own happiness. Saying no doesn't make you a bad person, and taking time for
+      yourself isn't selfish — protecting your boundaries is vital.
+      • Final takeaway ඔයාට හැමෝගෙම ජීවිතයේ හොඳ කෙනෙක් වෙන්න පුළුවන්. හැබැයි ඒ වෙනුවෙන් ඔයාගෙම ජීවිතයේ නරකම කෙනා වෙන්න එපා. මොකද අනිත්
+      හැමෝවම සතුටින් තියන්න උත්සාහ කරන අතරේ, ඔයාගේ සතුට ගැනත් හිතන්න ඕනේ කෙනෙක් ඉන්නවා... ඒ තමයි ඔයා. හිතලා බලන්න.
+      • Ends with channel logo + Like, Subscribe, and Share buttons.
+
+  ──────
+  📋 Extracted Story Elements (Strictly Based Only on What You Said)
+
+  • Mentioned Characters
+      • Nethmi (නෙත්මි) — Main protagonist (working adultoffice employee, lives with her father)
+      • Amaya (අමායා) — Nethmi's best friend
+      • Sanduni (සඳුනි) — Nethmi's office friendcolleague
+      • Nethmi's Father (තාත්තා) — Lives with Nethmi; falls sick and is admitted to the hospital
+      • Nethmi's Former School Teacher (පාසලේ පරණ ගුරුතුමිය  මැඩම්) — Meets Nethmi outside the hospital
+      and gives her life-changing advice
+      • Narrator — Guides the opening question, transitions, and final message
+  • Mentioned Places
+      • Nethmi's Bedroom (closed door, bed — present-day opening scene & getting ready for work
+      later)
+      • Nethmi's Home (where she lives with her father; father falls sick here and later returns
+      home)
+      • Nethmi's Office (කාර්යාලය) (where she works and Sanduni asks for help)
+      • Hospital — Going to Hospital & Outside the Ward (රෝහල  වාට්ටුවෙන් පිටත) (taking her father to
+      hospital; making phone calls outside the ward; sitting alone on a chairbench; talking with
+      her former teacher)
+  • Mentioned Props & Other Details
+      • Mobile phone (ringing non-stop in the bedroom; calling Amaya and Sanduni outside the
+      hospital; Amaya calling Nethmi)
+      • Bedroom door & bed
+      • Daily schedule  office workload  document that Amaya asks Nethmi to complete
+      • Hospital chair  bench outside the ward
+      • Specific scene requested short sequence showing Nethmi's father falling ill at home and
+      being taken to the hospital, plus Nethmi making phone calls outside the hospital ward
+      • Closing screen with channel logo + Like, Subscribe, and Share buttons
+
+  ──────
+  Is this story summary 100% accurate and complete, or would you like to change or add anything
+
+────────────────────────────────────────────────────────────
+ yes everythin is correct
+
+▸ Thought for 14s, 1.1k tokens
+
+
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    🎬 SINHALA MOTIVATION STUDIO · STAGE 310
+    [███░░░░░░░] 30%    ⏳ Est. time left (this step) ~1 min
+    ▶ Current Step Estimating natural video length (`169` Long-Form)
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Here is the honest duration breakdown for your confirmed 169 YouTube Long-Form story
+
+  • Opening Hook & Part 1 (Bedroom Turning Point) ~55–65 sec
+  • Part 2 (Flashback — Amaya, Sanduni at Office & Inner Fears) ~1 min 30 sec
+  • Part 3 (Father's Illness, Going to Hospital & Calls Outside the Ward) ~1 min 40 sec
+  • Part 4 (Former School Teacher's Wisdom Outside the Hospital) ~1 min 30 sec
+  • Part 5 (Returning Home, Quiet Change & Calmly Saying No to Amaya) ~1 min 10 sec
+  • Part 6 (Direct Motivational Closing Message + Outro) ~1 min 05 sec
+
+  Natural Estimated Length Around 7 to 8 minutes (sweet spot ~7 min 30 sec).
+  This gives every emotional beat, phone call, silent pause, and Sinhala motivational takeaway
+  natural breathing room without feeling rushed or stretched.
+  ──────
+  Based on your story, the natural length is around 7 to 8 minutes. Do you want to go with this
+  length, or do you want a fixed target length
+
+────────────────────────────────────────────────────────────
+ use natural length that u suggest
+
+● Explored 3 files (registry.json, main-characters.md, background-characters-...) (ctrl+o to expand)
+
+▸ Thought for 13s, 1.0k tokens
+
+
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    🎬 SINHALA MOTIVATION STUDIO · STAGE 410
+    [████░░░░░░] 40%    ⏳ Est. time left (this step) ~2 min
+    ▶ Current Step Cross-checking story characters against the Character Registry
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Here is the Character Recognition Table matching every character mentioned in your story against
+  our locked cast & registry
+
+   # │ Mentioned in     │ Suggested Match │ Match Confidence │ Character Bio &     │ Status 
+     │ Story            │ (Current        │                  │ Visual Summary      │ Action Needed
+     │                  │ Roster)         │                  │                     │
+  ───┼──────────────────┼─────────────────┼──────────────────┼─────────────────────┼────────────────
+   1 │ නෙත්මි (Nethmi) —   │ char_nethmi —   │ 100%             │ Female · Sinhala ·  │ Confirm
+     │ Main protagonist │ නෙත්මි (Nethmi)    │                  │ Main Protagonist.   │ (Note We can
+     │ (office          │                 │                  │ Warm brown skin     │ use
+     │ employee)        │                 │                  │ (#C98E67), jet-     │ tuition_casual
+     │                  │                 │                  │ black twin          │ for office
+     │                  │                 │                  │ braidsponytail w  │ wear OR add a
+     │                  │                 │                  │ sky-blue ribbon     │ dedicated
+     │                  │                 │                  │ (#3B82F6), warm     │ office_wear
+     │                  │                 │                  │ brown eyes.         │ outfit variant
+     │                  │                 │                  │ Preconfigured       │ for her while
+     │                  │                 │                  │ outfits            │ keeping her
+     │                  │                 │                  │ tuition_casual      │ locked
+     │                  │                 │                  │ (sky-blue kurta &   │ facehair.)
+     │                  │                 │                  │ navy trousers),     │
+     │                  │                 │                  │ home_everyday       │
+     │                  │                 │                  │ (peach frock), etc. │
+     │                  │                 │                  │ (LOCKED)            │
+   2 │ අමායා (Amaya) —    │ char_amaya —    │ 100%             │ Female · Sinhala ·  │ Confirm
+     │ Nethmi's best    │ අමායා (Amaya)     │                  │ Nethmi's Best       │
+     │ friend           │                 │                  │ Friend. Golden-warm │
+     │                  │                 │                  │ skin (#D49B74),     │
+     │                  │                 │                  │ shoulder-length     │
+     │                  │                 │                  │ wavy hair w coral- │
+     │                  │                 │                  │ red clip (#EF4444), │
+     │                  │                 │                  │ cheerful smile.     │
+     │                  │                 │                  │ Outfits            │
+     │                  │                 │                  │ tuition_casual      │
+     │                  │                 │                  │ (yellow top &       │
+     │                  │                 │                  │ charcoal            │
+     │                  │                 │                  │ skirttrousers),    │
+     │                  │                 │                  │ home_everyday (mint │
+     │                  │                 │                  │ top). (LOCKED)      │
+   3 │ තාත්තා (Nethmi's    │ char_wimalasiri │ 100%             │ 47 · Male · Sinhala │ Confirm
+     │ Father)          │ — විමලසිරි         │                  │ · Nethmi's Father.  │
+     │                  │ (Wimalasiri)    │                  │ Warm tan (#AD734E), │
+     │                  │                 │                  │ graying temples,    │
+     │                  │                 │                  │ neat mustache, kind │
+     │                  │                 │                  │ tired eyes. Wears   │
+     │                  │                 │                  │ blue checkered      │
+     │                  │                 │                  │ sarong + white      │
+     │                  │                 │                  │ shirt               │
+     │                  │                 │                  │ (home_sarong).      │
+     │                  │                 │                  │ (LOCKED)            │
+   4 │ පාසලේ පරණ ගුරුතුමිය    │ char_teacher —  │ 100%             │ 40 · Female ·       │ Confirm
+     │ (මැඩම්  Former  │ සඳමාලි ගුරුතුමිය      │                  │ Sinhala · School    │
+     │ School Teacher)  │ (Mrs.           │                  │ Teacher & Mentor.   │
+     │                  │ Sandamali)      │                  │ Warm complexion     │
+     │                  │                 │                  │ (#C48A64), neat low │
+     │                  │                 │                  │ bun (konde) w      │
+     │                  │                 │                  │ hairpin, slim       │
+     │                  │                 │                  │ rectangular         │
+     │                  │                 │                  │ glasses, teal or    │
+     │                  │                 │                  │ cream-gold saree    │
+     │                  │                 │                  │ (saree_teal        │
+     │                  │                 │                  │ saree_cream_gold).  │
+     │                  │                 │                  │ (LOCKED)            │
+   5 │ සඳුනි (Sanduni) —  │ ⚠️ NOT IN       │ 0%               │ No character named  │ Needs to be
+     │ Nethmi's office  │ ROSTER (New     │                  │ Sanduni (or Sinhala │ created &
+     │ friendcolleague │ Character)      │                  │ female office       │ added
+     │                  │                 │                  │ colleague) exists   │ permanently
+     │                  │                 │                  │ in registry.json    │
+     │                  │                 │                  │ yet.                │
+
+  (Optional silent background extras already in our DRAFT roster if you'd like them walking in the
+  background bg_young_02 නිමාලි (Nimalee) — Hospital Nurse, and bg_young_01 කසුන් (Kasun) — Office
+  Executive.)
+  ──────
+  Please review each character above and let me know
+
+  1. Do you confirm #1–#4 (Nethmi, Amaya, Wimalasiri, Mrs. Sandamali), and should we add an
+  office_wear outfit for Nethmi (or use her existing tuition_casual blue kurta)
+  2. For #5 — සඳුනි (Sanduni), how would you like her to look (approximate age, hairstyle, office
+  outfit colors, glassesaccessories), or would you like me to suggest a clean Sri Lankan office
+  look for her and add her permanently to the registry
+
+────────────────────────────────────────────────────────────
+ yes add office wear to nethmi,
+  create sanduni as you prefered.
+
+○ Thought for 41.7s (Registry assets, main characters, and background drafts are updated while pre...)
+● Explored 3 files (registry.json, render-character-previews.mjs, CharacterSvg.tsx)
+● Edited 3 files (registry.json, main-characters.md, background-characters-draft.md)
+● Ran 4 commands (+1 · Get-Command node -Er... · & CSoftwaresnode... failed)
+● Explored 2 files (locations-sri-lanka.md, SceneBackdrop.tsx)
+● Checked 1 task (task-38) (ctrl+o to expand)
+
+▸ Thought for 6s, 181 tokens
+
+
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    🎬 SINHALA MOTIVATION STUDIO · STAGE 410
+    [████░░░░░░] 40%    ⏳ Est. time left (this step)  1 min
+    ▶ Current Step Finalizing added character & outfit in Registry
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Done! Both updates have been permanently saved to
+  .agentsskillssinhala-motivationcharactersregistry.json,
+  .agentsskillssinhala-motivationreferencesmain-characters.md, and
+  .agentsskillssinhala-motivationreferencesbackground-characters-draft.md (and the updated
+  preview PNGs are rendering in the background)
+
+  1. char_nethmi — නෙත්මි (Nethmi) · New office_wear Outfit Added (LOCKED)
+      • Crisp pale-blue blouse (#EFF6FF), neat navy office blazer & dark trousers (#1E3A8A),
+      signature sky-blue hair ribbon (#3B82F6), formal dark flats (#1E293B), keeping her locked face,
+      skin tone, and hair 100% consistent.
+  2. bg_young_12 — සඳුනි (Sanduni) · New Character Created (LOCKED)
+      • Role Nethmi's Office Colleague  Friend · Age 25 · Female · Sinhala
+      • Look Warm complexion (#CE946E), sleek high ponytail with amber clip (#D97706), pale-pink
+      blouse (#FCE7F3) under a deep burgundy office blazer (#831843), formal flats, carries an
+      office clipboardfiles (distinct visual contrast from Nethmi's sky-bluenavy and Amaya's
+      yellowcharcoal).
+
+
+  ✅ Final Character Cast for This Episode
+
+  1. char_nethmi — නෙත්මි (Nethmi) (office_wear + home_everyday)
+  2. char_amaya — අමායා (Amaya) (tuition_casual  home_everyday)
+  3. char_wimalasiri — විමලසිරි (Wimalasiri) (home_sarong)
+  4. char_teacher — සඳමාලි ගුරුතුමිය (Mrs. Sandamali) (saree_teal)
+  5. bg_young_12 — සඳුනි (Sanduni) (blazer_office)
+  ──────
+  Are all 5 characters 100% approved (Characters Done) so we can move to Stage 4B — Location
+  Recognition
+
+  The updated character preview PNGs have finished rendering! You can preview the newly added
+  Sanduni (bg_young_12) here
+
+  • .agentsskillssinhala-motivationassetscharacter-previewsbackgroundbg_young_12.png
+
+  Let me know if all 5 characters are 100% approved so we can proceed to Stage 4B — Location
+  Recognition!
+
+────────────────────────────────────────────────────────────
+ amaya is also not a school children, මේ අමායයි මේ වැඩට යන එක්කෙනෙක්. මේ ඉස්කෝളെ ළමයෙක් නෙමෙයි. එයാവත් අර
+  අපේ නෙත්මි, සමුනි වගේම හദන්න. ඔයා කැමതി ස්ටයිල් එකක් යූස් කරන්න. එයාවත් අප්ඩേට් කරන්න.
+
+○ Thought for 11.3s (Character profiles require immediate revision. Initial setup mistakenly cast...)
+● Edited 2 files (registry.json, main-characters.md) (ctrl+o to expand)
+
+▸ Thought for 8s, 170 tokens
+
+
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    🎬 SINHALA MOTIVATION STUDIO · STAGE 410
+    [████░░░░░░] 40%    ⏳ Est. time left (this step)  1 min
+    ▶ Current Step Updated Amaya with `office_wear` outfit
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Updated! I permanently added the office_wear outfit variant for Amaya (char_amaya) in
+  .agentsskillssinhala-motivationcharactersregistry.json and
+  .agentsskillssinhala-motivationreferencesmain-characters.md
+
+  • char_amaya — අමායා (Amaya) · New office_wear Outfit (LOCKED)
+      • Warm cream-amber blouse (#FEF3C7), sleek charcoal office blazer & trousers (#1F2937), gold
+      accent (#F59E0B), her signature coral-red hairclip (#EF4444), and formal dark flats (#1E293B)
+      — keeping her locked face and wavy shoulder-length hair 100% consistent while clearly
+      distinguishing her from Nethmi (pale-bluenavy) and Sanduni (pale-pinkburgundy).
+
+
+  ✅ Final Character Cast (All 5 Working-AdultEpisode Ready)
+
+  1. char_nethmi — නෙත්මි (Nethmi) (office_wear + home_everyday)
+  2. char_amaya — අමායා (Amaya) (office_wear + home_everyday)
+  3. char_wimalasiri — විමලසිරි (Wimalasiri) (home_sarong)
+  4. char_teacher — සඳමාලි ගුරුතුමිය (Mrs. Sandamali) (saree_teal)
+  5. bg_young_12 — සඳුනි (Sanduni) (blazer_office)
+  ──────
+  Are all 5 characters now 100% approved (Characters Done) so we can move to Stage 4B — Location
+  Recognition
+
+────────────────────────────────────────────────────────────
+ lets go the characters are aproved
+
+▸ Thought for 16s, 687 tokens
+
+
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    🎬 SINHALA MOTIVATION STUDIO · STAGE 4B10
+    [████▌░░░░░] 45%    ⏳ Est. time left (this step) ~1 min
+    ▶ Current Step Cross-checking story places against our 40 Fixed Sri Lankan Locations
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Here is the Location Recognition Table matching every place in your story against our 40 fixed Sri
+  Lankan locations
+
+   # │ Mentioned in     │ Suggested Fixed  │ Match Confidence │ Blueprint & Code    │ Action Needed
+     │ Story            │ Location         │                  │ Status              │
+  ───┼──────────────────┼──────────────────┼──────────────────┼─────────────────────┼───────────────
+   1 │ Nethmi's Bedroom │ loc_02_nethmi_st │ 100%             │ Pastel sky-blue     │ Confirm
+     │ (door shut,      │ udy_bedroom —    │                  │ walls, single bed,  │
+     │ sitting on bed   │ නෙත්මිගේ කාමරය        │                  │ desk with timetable │
+     │ w ringing       │                  │                  │ (කාලසටහන), bedroom   │
+     │ phone; getting   │                  │                  │ door & window ·     │
+     │ ready for work)  │                  │                  │ Blueprint Ready     │
+     │                  │                  │                  │ (will build & save  │
+     │                  │                  │                  │ reusable SVG in     │
+     │                  │                  │                  │ Stage 9)            │
+   2 │ Nethmi's Home    │ loc_01_nethmi_li │ 100%             │ Cream walls, red-   │ Confirm
+     │ Living Room      │ ving_room — නෙත්මිගේ │                  │ cement floor,       │
+     │ (living with     │ නිවසේ සාලය          │                  │ wooden cane chairs, │
+     │ father; father   │                  │                  │ teak table, family  │
+     │ falling ill;     │                  │                  │ photo, ceiling fan  │
+     │ bringing him     │                  │                  │ · Blueprint Ready   │
+     │ back home)       │                  │                  │ (will build & save  │
+     │                  │                  │                  │ reusable SVG in     │
+     │                  │                  │                  │ Stage 9)            │
+   3 │ Going from Home  │ loc_04_nethmi_ho │ 90%              │ Front veranda       │ Confirm
+     │ to Hospital      │ me_garden_gate — │                  │ (istoppuwa), sandy  │
+     │ (short clip      │ නිවසේ මිදුල සහ ගේට්ටුව  │                  │ courtyard, front    │
+     │ taking father to │                  │                  │ gate opening to     │
+     │ hospital)        │                  │                  │ village lane w     │
+     │                  │                  │                  │ three-wheelertuk-  │
+     │                  │                  │                  │ tuk · Blueprint     │
+     │                  │                  │                  │ Ready (will build & │
+     │                  │                  │                  │ save reusable SVG   │
+     │                  │                  │                  │ in Stage 9)         │
+   4 │ Nethmi's Office  │ loc_17_office_wo │ 100%             │ Sri Lankan office   │ Confirm
+     │ (කාර්යාලය) (working │ rkplace — කාර්යාලය  │                  │ interior,           │
+     │ at desk; Sanduni │                  │                  │ woodenmetal desks  │
+     │ asking for help) │                  │                  │ with file folders,  │
+     │                  │                  │                  │ desktop computer,   │
+     │                  │                  │                  │ ceiling fan, wall   │
+     │                  │                  │                  │ clock · Blueprint   │
+     │                  │                  │                  │ Ready (will build & │
+     │                  │                  │                  │ save reusable SVG   │
+     │                  │                  │                  │ in Stage 9)         │
+   5 │ Hospital —       │ loc_19_hospital_ │ 100%             │ Pale-mintwhite     │ Confirm
+     │ Outside the Ward │ clinic — රෝහල    │                  │ hospital corridor   │
+     │ (රෝහල  වාට්ටුවෙන්     │ බෙහෙත් ශාලාව          │                  │ outside ward, rows  │
+     │ පිටත) (calling    │                  │                  │ of blue metal       │
+     │ Amaya & Sanduni, │                  │                  │ waiting chairs,     │
+     │ sitting alone on │                  │                  │ ward door plaque,   │
+     │ bench, meeting   │                  │                  │ ceiling tube light  │
+     │ former teacher)  │                  │                  │ · Blueprint Ready   │
+     │                  │                  │                  │ (will build & save  │
+     │                  │                  │                  │ reusable SVG in     │
+     │                  │                  │                  │ Stage 9)            │
+
+  All 5 story locations match our fixed reusable catalog cleanly (no missing places to invent!).
+  ──────
+  Are all 5 locations 100% approved so we can move to Stage 5 — Full Story Script, Per-Character
+  Lines & Sound Planning
+
+────────────────────────────────────────────────────────────
+ yes verified
+
+▸ Thought for 20s, 2.1k tokens
+
+
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    🎬 SINHALA MOTIVATION STUDIO · STAGE 510
+    [█████░░░░░] 50%    ⏳ Est. time left (this step) ~2–3 min
+    ▶ Current Step Reviewing complete Sinhala script, character lines & sound plan (`169` · ~7 min
+    30 sec)
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Here is the complete scene-by-scene Sinhala Script, Per-Character Line Breakdown, and Sound &
+  Atmosphere Plan for your 169 Long-Form (~7 min 30 sec) episode
+  ──────
+  🎬 Scene 1 · 000 – 055 (55s) — Opening Hook, Introducing Nethmi & The Closed Door
+
+  • Location loc_02_nethmi_study_bedroom (නෙත්මිගේ කාමරය) · Mood twilight_dusk → quiet_night (cool
+  indigo shadow, soft phone glow)
+  • Visual Rhythm (2–3s events) Frame-0 dim bedroom light & vibrating phone → quick warm glimpse of
+  Nethmi smilinghelping → cuts back to bedroom door closing firmly → phone screen lighting up
+  repeatedly (අමායා, ගෙදරින්) → slow push-in on Nethmi sitting on the bed.
+  • Lines & Acting
+      • Narrator (Open Loop · 000–007) හැමෝම සතුටු කරන්න ගිය ඇයගේ ජීවිතයට අවසානයේ මොකද වුණේ
+      • Narrator (007–024) නෙත්මි කියන්නේ හැමෝටම උදව් කරපු හරිම හොඳ ගැහැණු ළමයෙක්. ගෙදර කෙනෙක්ට වුණත්, යාළුවෙක්ට වුණත් ප්‍රශ්නයක්
+      වුණාම මුලින්ම ඒ ගැන හොයලා බලන්නේ නෙත්මි.
+      • Narrator (024–040) හැබැයි එක දවසක් සිද්ධ වුණු දෙයක් නිසා ඇයගේ ජීවිතේ සම්පූර්ණයෙන්ම වෙනස් වුණා. එදා ඇය කාමරයට ගිහින් දොර
+      වහගත්තා. දුරකථනය දිගටම නාද වුණා. යාළුවෝ කතා කළා, ගෙදරින් කතා කළා... හැබැයි වෙනදා හැමෝටම උත්තර දෙන නෙත්මි එදා කිසිම කෙනෙක්ට උත්තර
+      දුන්නේ නැහැ.
+      • char_nethmi — නෙත්මි (Nethmi) (Outfit home_everyday · Expression sad · Motion idle → talk ·
+      Sitting on bed, inner monologue)
+      │ මම හැමෝම වෙනුවෙන් මෙච්චර දේවල් කරනවා... ඒත් මටම මාව අවශ්‍ය වුණු වෙලාවේ කවුරුවත් නැත්තේ ඇයි
+
+      • Narrator (Flashback Bridge · 048–055) හැබැයි නෙත්මි එතැනට ආවේ කොහොමද ඒක තේරුම් ගන්න නම් අපි ටිකක් එයාගේ
+      අතීතයට යන්න ඕනේ...
+  • Planned Sounds (Planning Only)
+      • Ambient Quiet evening crickets, distant ceiling fan hum.
+      • SFX Beats 0.0s deep atmospheric swell, wooden door click-shut, muffled phone
+      vibrationringtone (×3), quiet sigh, soft reverse-whoosh into flashback.
+      • Music Cue Soft, tender melancholic piano (ducked -8dB under narration).
+
+  ──────
+  🎬 Scene 2 · 055 – 140 (45s) — Flashback Amaya's Phone Call
+
+  • Location loc_02_nethmi_study_bedroom (නෙත්මිගේ කාමරය) · Mood bright_morning (warm sunlit window,
+  wall timetable කාලසටහන clearly visible)
+  • Visual Rhythm Warm flashback wipe → Nethmi ticking items on her neat schedule → phone rings →
+  split-screen call bubble with Amaya (office_wear) → close-up of Nethmi glancing at her stacked
+  tasks, then smiling warmly.
+  • Lines & Acting
+      • Narrator (055–105) නෙත්මිට අමායා කියලා හොඳම යාළුවෙක් හිටියා. දවසක් අමායා නෙත්මිට කෝල් කළා.
+      • char_amaya — අමායා (Amaya) (Outfit office_wear · Expression hopeful · Motion talk · On
+      phone call)
+      │ අනේ නෙත්මි, මට හෙට පොඩි වැඩක් තියෙනවා. ඔයාට පුළුවන්ද ඒකට උදව් කරන්න
+
+      • Narrator (115–128) නෙත්මි කාලසටහනකට අනුව පිළිවෙළට වැඩ කරන කෙනෙක්. එදා ඇයටත් ගොඩක් වැඩ තිබුණා. ඒත් නෙත්මි කිව්වේ...
+      • char_nethmi — නෙත්මි (Nethmi) (Outfit home_everyday · Expression happy · Motion talk ·
+      Holding phone)
+      │ හරි අනේ, මම ඒක කරන්නම්.
+
+  • Planned Sounds (Planning Only)
+      • Ambient Bright Sri Lankan morning birdsong, gentle breeze through curtain.
+      • SFX Beats Pen-on-paper scratch, cheerful phone ring, call pickup chime, soft smile beat.
+      • Music Cue Light, warm acoustic guitar & gentle marimba pulse.
+
+  ──────
+  🎬 Scene 3 · 140 – 235 (55s) — Flashback Office, Sanduni's Request & The Two Inner Fears
+
+  • Location loc_17_office_workplace (කාර්යාලය) · Mood hot_midday → golden_afternoon (ceiling fan
+  spinning, tall stack of manila files on Nethmi's desk)
+  • Visual Rhythm Typing at office desk → Sanduni (bg_young_12, blazer_office) walks in holding
+  files → drops extra files onto Nethmi's desk → fast visual montage of days flipping  files piling
+  up → slow dim around Nethmi showing her two quiet fears as soft on-screen visual cues.
+  • Lines & Acting
+      • Narrator (140–149) ඊළඟ දවසෙත් කාර්යාලයේ වැඩ කරන එයාගේ තව යාළුවෙක් වුණු සඳුනි නෙත්මි ළඟට ආවා.
+      • bg_young_12 — සඳුනි (Sanduni) (Outfit blazer_office · Expression neutral → hopeful · Motion
+      walk → talk · Holding clipboardfiles)
+      │ නෙත්මි, මගේ වැඩ ටිකත් ඔයාට පොඩ්ඩක් මේ ටික විතරක් කරලා දෙන්න පුළුවන්ද මම අද ටිකක් හදිස්සියෙම එළියට යනවා.
+
+      • char_nethmi — නෙත්මි (Nethmi) (Outfit office_wear · Expression tired → happy · Motion talk ·
+      Looking at tall stack of files)
+      │ හරි... මම බලන්නම්.
+
+      • Narrator (205–235) දවසින් දවස මේක සාමාන්‍ය දෙයක් වුණා. හැමෝම දැනගෙන හිටියා නෙත්මිගෙන් ඕනෑම වෙලාවක උදව්වක් ඉල්ලන්න පුළුවන්
+      කියලා. හැබැයි කවුරුවත් ඇගෙන් ඇහුවේ නැහැ — 'නෙත්මි, ඔයාට මහන්සිද ඔයාට උදව්වක් ඕනෙද' කියලා. ඇයත් කාටවත් කිව්වේ නැහැ. මොකද ඇයගේ හිතේ
+      බයක් තිබුණා — කෙනෙකුට බැහැ කිව්වොත් ඒ කෙනා තමන් ගැන වැරදියට හිතයිද අකමැත්ත ප්‍රකාශ කළොත් ඒ කෙනා තමන්ගෙන් ඈත් වෙයිද ඒ බය නිසාම ඇය
+      හැම වෙලාවෙම අනිත් අයගේ කැමැත්තට ඉඩ දුන්නා.
+  • Planned Sounds (Planning Only)
+      • Ambient Soft office keyboard clicks, ceiling fan hum, muted office chatter.
+      • SFX Beats Footsteps approaching, paper folder thud on desk, wall clock tick-tock speeding
+      up gently, subtle heartbeat pulse on the two fears.
+      • Music Cue Acoustic guitar slows and shifts into a subtle, wistful minor-key cello pad.
+
+  ──────
+  🎬 Scene 4 · 235 – 320 (45s) — The Crisis Father Falls Ill & Rushing to Hospital
+
+  • Location loc_01_nethmi_living_room (නිවසේ සාලය) → loc_04_nethmi_home_garden_gate (නිවසේ මිදුල සහ ගේට්ටුව)
+  · Mood twilight_dusk  overcast (urgent cooler tones)
+  • Visual Rhythm Calendarweeks transition → Wimalasiri (char_wimalasiri, home_sarong) suddenly
+  feels dizzy and sits heavily on the cane chair clutching his chesthead → Nethmi rushes to his
+  side in panic → short exterior clip at the garden gate helping her father carefully into a waiting
+  three-wheelertuk-tuk heading to the hospital.
+  • Lines & Acting
+      • Narrator (235–252) ඔය විදිහට සති ගණනාවක් ගෙවිලා ගියා. නෙත්මිට ගොඩක් ප්‍රශ්නවලට මුහුණ දෙන්න සිද්ධ වුණත් ඇය ඒ හැම
+      දෙයකටම මුහුණ දුන්නා. හැබැයි එක දවසක්... නෙත්මිගේ තාත්තා හදිසියේම අසනීප වුණා.
+      • char_nethmi — නෙත්මි (Nethmi) (Outfit home_everyday · Expression stressed · Motion walk →
+      emphasis · Supporting Wimalasiri)
+      │ තාත්තේ! තාත්තේ, ඉන්න... අපි දැන්ම හොස්පිටල් යමු!
+
+      • char_wimalasiri — විමලසිරි (Wimalasiri) (Outfit home_sarong · Expression tired · Motion idle
+      · Weak, holding Nethmi's arm)
+      │ (Quiet weak breath  cough, nodding gently toward Nethmi)
+
+      • Narrator (305–320) ගෙදර හිටියේ නෙත්මියි තාත්තයි විතරයි. ඒ වෙලාවේ නෙත්මිට අනිවාර්යයෙන්ම යාළුවෙකුගේ උදව්වක් ඕනෙම වුණා.
+  • Planned Sounds (Planning Only)
+      • Ambient Overcast evening wind, distant road traffic.
+      • SFX Beats Teacupglass rattle, urgent footsteps on red-cement floor, iron gate opening,
+      three-wheeler engine starting & pulling away.
+      • Music Cue Tense, pulsing soft strings building emotional urgency.
+
+  ──────
+  🎬 Scene 5 · 320 – 425 (65s) — Mid-Video Re-Hook Standing Alone Outside the Hospital Ward
+
+  • Location loc_19_hospital_clinic (රෝහල  වාට්ටුවෙන් පිටත) · Mood quiet_night (cool clinical mint
+  corridor, glowing fluorescent tube, rows of blue chairs)
+  • Visual Rhythm Nethmi stepping outside the ward door dialing her phone → split-screen call with
+  Amaya → 100%→115% Zoom Punch + Beat SFX (Organic Mid-Video Re-Hook at ~345) when Amaya refuses →
+  Nethmi dials Sanduni → second refusal → phone lowers slowly → Nethmi sits alone on the blue bench,
+  memory vignettes fading softly behind her.
+  • Lines & Acting
+      • char_nethmi — නෙත්මි (Nethmi) (Outfit home_everyday · Expression stressed → hopeful · Motion
+      talk · Calling Amaya outside ward)
+      │ අමායා, මට අද පොඩි උදව්වක් ඕනේ. තාත්තා හොස්පිටල් එකේ. ඔයාට පුළුවන්ද මට ටිකක් උදව් කරන්න
+
+      • Narrator (336–341) අමායා මොහොතක් නිහඬව හිටියා...
+      • char_amaya — අමායා (Amaya) (Outfit office_wear · Expression neutral · Motion talk · On
+      phone — MID-VIDEO RE-HOOK)
+      │ අනේ නෙත්මි, මට අද නම් එන්න වෙන්නේ නැහැ. මටත් වැඩ ගොඩක් තියෙනවා.
+
+      • Narrator (350–357) නෙත්මි ඒක තේරුම් ගත්තා. ඊට පස්සේ ඇය සඳුනිටත් කෝල් කළා.
+      • bg_young_12 — සඳුනි (Sanduni) (Outfit blazer_office · Expression neutral · Motion talk · On
+      phone)
+      │ අද නම් මට එන්න බැහැ නෙත්මි, වෙන දවසක් බලමු.
+
+      • Narrator (405–425) නෙත්මිට එදා කිසිම දෙයක් කියාගන්න බැරි වුණා. ඇය ෆෝන් එක කට් කරලා, රෝහලේ පුටුවක තනිවම වාඩි වුණා.
+      පසුගිය අවුරුදු කීපයම අනිත් අය වෙනුවෙන් කරපු කැපකිරීම්, තමන්ගේ අවශ්‍යතා පැත්තකට දාලා අනිත් අයගේ ප්‍රශ්න විසඳපු හැටි ඇයට මතක් වුණා...
+      ඒත් ඇයට උදව්වක් ඕන වෙලාවේ හැමෝම කාර්යබහුලයි.
+  • Planned Sounds (Planning Only)
+      • Ambient Quiet hospital corridor hum, distant muffled footsteps.
+      • SFX Beats Phone dial tone, tense 1.5s silence beat, low cinematic thud on Amaya's refusal
+      (Re-Hook), phone call-end beep, slow heavy sit on metal bench.
+      • Music Cue Sparse solo piano notes with warm low pad; deep emotional loneliness.
+
+  ──────
+  🎬 Scene 6 · 425 – 545 (80s) — The Turning Point Former School Teacher's Wisdom
+
+  • Location loc_19_hospital_clinic (රෝහල  වාට්ටුවෙන් පිටත) · Mood quiet_night → warm amber halo
+  softening the cold hospital light as wisdom lands
+  • Visual Rhythm Gentle footsteps entering frame → Mrs. Sandamali (char_teacher, saree_teal)
+  notices Nethmi and sits beside her → Nethmi looks up tearfully and speaks → Mrs. Sandamali listens
+  patiently, then leans in gently delivering the turning-point advice → close-up of Nethmi's eyes
+  clearing in silent realization.
+  • Lines & Acting
+      • Narrator (425–436) හැබැයි මෙතැනින් කතාව අවසන් වෙන්නේ නැහැ. ඇය රෝහලෙන් පිටත පුටුවේ තනිවම ඉන්නකොට, ඇය ඉගෙන ගත්ත පාසලේ
+      පරණ ගුරුතුමියක් එතැනින් ආවා.
+      • char_teacher — සඳමාලි ගුරුතුමිය (Mrs. Sandamali) (Outfit saree_teal · Expression hopeful →
+      neutral · Motion walk → talk · Gentle concern)
+      │ දුවේ... මොකද මෙතන තනියම
+
+      • Narrator (444–455) නෙත්මි හැමදේම කියන්න පටන් ගත්තා — තමන් හැමෝම වෙනුවෙන් කරපු දේවල්, වැඩ අතහැරපු අවස්ථා, අනිත් අයගේ
+      හිත රිදෙයි කියලා තමන්ගේ කැමැත්ත යටපත් කරගත්ත හැටි...
+      • char_nethmi — නෙත්මි (Nethmi) (Outfit home_everyday · Expression sad · Motion talk · Looking
+      up at her teacher)
+      │ මැඩම්, මම හැමෝටම හොඳ කෙනෙක් වෙන්න උත්සාහ කළා. ඒත් ඇයි මටම මෙහෙම වෙන්නේ
+
+      • char_teacher — සඳමාලි ගුරුතුමිය (Mrs. Sandamali) (Outfit saree_teal · Expression peaceful →
+      proud · Motion talk · Warm, wise gaze)
+      │ දුවේ, අනිත් අයට උදව් කරන එක වැරදි නැහැ. ඒත් අනිත් අයව සතුටු කරන්න ගිහින් තමන්ගේ ජීවිතේ අමතක කරගන්න එකයි වැරදි. ඔයා හැම
+      │ වෙලාවෙම 'ඔව්' කියපු නිසා මිනිස්සු ඔයාගෙන් ඕනෑම වෙලාවක ඕනෑම උදව්වක් ඉල්ලන්න පුළුවන් කියලා හිතන්න පුරුදු වෙලා. හැබැයි ඔයාටත් සීමාවක් තියෙනවා
+      │ කියලා ඔයා කවදාවත් ඒ අයට කියලා නැහැ.
+
+      • Narrator (536–545) ඒ වචන ඇහුණු ගමන්ම නෙත්මි නිහඬ වුණා...
+  • Planned Sounds (Planning Only)
+      • Ambient Soft hospital corridor stillness gradually warming.
+      • SFX Beats Soft sandals approaching, gentle bench creak, quiet breath inhale before
+      teacher's advice, warm resonant chime on සීමාවක් තියෙනවා.
+      • Music Cue Piano resolves into a warm, comforting chord progression with soft strings.
+
+  ──────
+  🎬 Scene 7 · 545 – 645 (60s) — Quiet Transformation & Calmly Saying No
+
+  • Location loc_01_nethmi_living_room (නිවසේ සාලය) → loc_02_nethmi_study_bedroom (නෙත්මිගේ කාමරය) · Mood
+  bright_morning (crisp golden morning sunlight!)
+  • Visual Rhythm Nethmi gently guiding recovering Wimalasiri back into the sunlit living room →
+  short montage of Nethmi resting with tea, planning her own goals → cuts to bedroom Nethmi dressed
+  neatly in office_wear getting ready for work → phone rings (Amaya) → Nethmi smiles peacefully and
+  replies calmly.
+  • Lines & Acting
+      • Narrator (545–612) රෝහලෙන් තාත්තාවත් එක්කගෙන නෙත්මි ගෙදර ආවා. එදායින් පස්සේ නෙත්මි එකපාරට වෙනස් වුණේ නැහැ. ඇය තවමත්
+      අනිත් අයට උදව් කරනවා, තමන්ගේ වගකීම් හරියට ඉටු කරනවා. හැබැයි ඇය එක දෙයක් වෙනස් කළා — කරන්න බැරි දෙයක් ඉල්ලුවොත් ඒ බව අවංකව
+      කිව්වා, විවේකයක් අවශ්‍ය නම් කාලය වෙන් කළා, තීරණ ගන්නකොට අනිත් අය මොනවා හිතයිද කියන එකට වඩා තමන්ට ඇත්තටම අවශ්‍ය මොකක්ද කියලා
+      හිතුවා.
+      • Narrator (612–617) දවසක් වැඩට යන්න සූදානම් වෙන අතරේ අමායා ආයෙත් කෝල් කළා.
+      • char_amaya — අමායා (Amaya) (Outfit office_wear · Expression stressed · Motion talk · On
+      phone)
+      │ නෙත්මි, මට හෙට අනිවාර්යයෙන්ම මේ ඩොකියුමන්ට් එක කරන්නම ඕනේ. මම අද පොඩ්ඩක් බිසී, ඔයාට පුළුවන්ද මේක පොඩ්ඩක් කරලා දෙන්න
+
+      • char_nethmi — නෙත්මි (Nethmi) (Outfit office_wear · Expression peaceful → happy · Motion
+      talk · Warm, confident smile)
+      │ අනේ අමායා, හෙට නම් මට ඒක කරන්න බැහැ. මටත් මගේ වැඩ ගොඩක් තියෙනවා. වෙන දවසක පුළුවන් වුණොත් මම ඒ උදව්ව කරලා දෙන්නම්.
+
+      • Narrator (636–645) ඇය ඒක කිව්වේ තරහින් නෙවෙයි, පළිගන්න චේතනාවෙන් නෙවෙයි — තමන්ටත් ජීවිතයක් තියෙන බව තේරුම් අරගෙන.
+  • Planned Sounds (Planning Only)
+      • Ambient Cheerful morning sunlight ambiance, soft teacup clink, gentle breeze.
+      • SFX Beats Door opening warmly, phone ringtone, calm call-end tone, subtle uplifting sparkle
+      chime.
+      • Music Cue Inspiring, hopeful acoustic guitar + warm piano lift.
+
+  ──────
+  🎬 Scene 8 · 645 – 730 (45s) — Direct Closing Message to the Viewer (+ Outro)
+
+  • Location loc_02_nethmi_study_bedroom (looking out sunlit morning window, golden rays) · Mood
+  misty_dawn  golden_afternoon (warm, cinematic golden-hour glow)
+  • Visual Rhythm Slow cinematic pull-back as Nethmi looks out the sunlit window peacefully → clean
+  Sinhala keynote phrases appearing gracefully alongside narration → 350ms Pre-Payoff Emotional
+  Pause (BGM drop) right before the final line → transitions cleanly into the Outro (~8s, confirmed
+  in Stage 6).
+  • Lines & Acting
+      • Narrator (Micro-Callback + Direct Question · 645–702) හැමෝම සතුටු කරන්න ගිය ඒ ගමන ගැන දැන් මම
+      ඔයාලගෙන් පොඩි ප්‍රශ්නයක් අහන්නම්... ඔයත් නෙත්මි වගේ කෙනෙක්ද කෙනෙකුගේ හිත රිදෙයි කියලා තමන්ට අකමැති දේවල් පවා කරන, අනිත් අය වැරදියට
+      හිතයි කියලා තමන්ගේ අදහස් හංගන කෙනෙක්ද
+      • Narrator (702–717) අනිත් අයව සතුටු කරන එක හොඳ දෙයක්. ඒත් ඒ වෙනුවෙන් තමන්ගේ සතුට නැති කරගන්න එපා. කෙනෙකුට 'බැහැ'
+      කියන එකෙන් ඔයා නරක මනුස්සයෙක් වෙන්නේ නැහැ. තමන් වෙනුවෙන් කාලය වෙන් කරන එක ආත්මාර්ථකාමී වීමක් නෙවෙයි — තමන්ගේ සීමාවන් ආරක්ෂා කරගැනීම
+      ජීවිතයේ වැදගත් දෙයක්.
+      • [⏸️ 350ms PRE-PAYOFF EMOTIONAL PAUSE — BGM gently dips to near-silence]
+      • Narrator (Final Payoff · 717–730) ඒ නිසා මතක තියාගන්න — ඔයාට හැමෝගෙම ජීවිතයේ හොඳ කෙනෙක් වෙන්න පුළුවන්. හැබැයි ඒ
+      වෙනුවෙන් ඔයාගෙම ජීවිතයේ නරකම කෙනා වෙන්න එපා. මොකද අනිත් හැමෝවම සතුටින් තියන්න උත්සාහ කරන අතරේ, ඔයාගේ සතුට ගැනත් හිතන්න ඕනේ කෙනෙක්
+      ඉන්නවා... ඒ තමයි ඔයා. හිතලා බලන්න.
+  • Planned Sounds (Planning Only)
+      • Ambient Gentle golden morning wind & distant birds.
+      • SFX Beats Soft page-turn  subtle swell, 350ms silence drop before final line, warm
+      resonant final chord sustain.
+      • Music Cue Emotional inspirational piano & warm strings crescendo, then gentle fade into
+      Outro.
+
+
+  (Note Voiceover synthesis remains deferred until configured — this is our complete script & sound
+  plan for visual pacing, Sinhala captions, and audio cue markers.)
+  ──────
+  Would you like to include anything special in the story, or change any character's lines, scenes,
+  or planned sounds
+  (Once you confirm, we'll move to Stage 6 — Outro Confirmation!)
+
+────────────────────────────────────────────────────────────
+ ඔක්കോම හොඳයි. වැඩේ කරගෙන යන්න.
+
+● Explored 1 file (outro-and-branding.md) (ctrl+o to expand)
+
+▸ Thought for 9s, 296 tokens
+
+
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    🎬 SINHALA MOTIVATION STUDIO · STAGE 610
+    [██████░░░░] 60%    ⏳ Est. time left (this step)  1 min
+    ▶ Current Step Confirming your consistent ending  outro (`169`)
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  For your 169 Long-Form video, we have our preconfigured consistent 3.5s Full-Bleed Outro
+  featuring Nethmi, your Channel Logo badge, and animated Like & Share buttons — available in two
+  platform-native versions
+
+  • YouTube (YT) Outro Animated red SUBSCRIBE (SUBSCRIBE කරන්න) button + ringing Bell (🔔) + Like &
+  Share
+  • Facebook (FB) Outro Animated blue + FOLLOW (FOLLOW කරන්න) button + Like & Share
+
+  (Until you provide your final channel namelogo file, we'll use our clean preconfigured branding
+  badge placeholder — or feel free to share your channel name or logo path right now if you'd like
+  it included!)
+  ──────
+  Which ending would you like for this episode
+
+  1. Both Outros (YT + FB — Recommended!) (exports both a YouTube master and a Facebook master)
+  2. YouTube Only (YT — Subscribe + Bell + Like + Share)
+  3. Facebook Only (FB — + Follow + Like + Share)
+  4. No Outro
+
+────────────────────────────────────────────────────────────
+ chanel name  Think For A Second
+  logo and the cover photo also attached
+  ▸ 📎 2 image(s) (423 KB)  (ctrl+o to expand)
+
+○ Thought for 11.7s (Extracted visual identity assets reveal a cosmic plum and rose-pink color sch...)
+● Ran (New-Item -ItemType Directory -Force -Path .agentsskillssinhala-motivationassetsbrand...)
+● Edited 1 file (outro-and-branding.md) (ctrl+o to expand)
+
+▸ Thought for 7s, 143 tokens
+
+
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    🎬 SINHALA MOTIVATION STUDIO · STAGE 610
+    [██████░░░░] 60%    ⏳ Est. time left (this step)  1 min
+    ▶ Current Step Locked Think For A Second branding — confirming platform outro(s)
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Love the branding! I have permanently saved and locked your official Think For A Second (THINK •
+  REFLECT • GROW) logo, cover banner, and deep plum  rose-pink color palette into
+
+  • .agentsskillssinhala-motivationassetsbrandchannel-logo.jpg
+  • .agentsskillssinhala-motivationassetsbrandchannel-banner.jpg
+  • .agentsskillssinhala-motivationreferencesoutro-and-branding.md
+
+  Every future video will now automatically use your exact Think For A Second branding!
+
+  Just to confirm one last detail for Stage 6 which outro export(s) would you like for this
+  episode
+
+  1. Both Outros (YT + FB — Recommended!) (exports one YouTube SUBSCRIBE master + one Facebook +
+  FOLLOW master)
+  2. YouTube Only (YT — Subscribe + Bell + Like + Share)
+  3. Facebook Only (FB — + Follow + Like + Share)
+  4. No Outro
+
+────────────────────────────────────────────────────────────
+ in the intro we have something like this Sitting on her bed, she thinks මම හැමෝම වෙනුවෙන් මෙච්චර
+  දේවල් කරනවා... ඒත් මටම මාව අවශ්‍ය වුණ වෙලාවේ කවුරුවත් නැත්තේ ඇයි
+  after this add small intro about subscribe thing. no need of outro here with subscribe thing.
+
+▸ Thought for 18s, 720 tokens
+
+
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    🎬 SINHALA MOTIVATION STUDIO · STAGE 710
+    [███████░░░] 70%    ⏳ Est. time left (this step) ~1 min
+    ▶ Current Step Choosing your Opening Hook Style (`Style 1  2  3`)
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Locked in! We will place a sleek ~4s Think For A Second animated intro bumper (logo + SUBSCRIBE 
+  Bell  Like & Share) right after Nethmi's bedroom thought (මටම මාව අවශ්‍ය වුණු වෙලාවේ කවුරුවත් නැත්තේ ඇයි)
+  and end the video cleanly on ඒ තමයි ඔයා. හිතලා බලන්න. without a subscribe outro.
+  ──────
+  🪝 Choose Your Opening Hook Style (000 – 007)
+
+  The core story stays 100% identical — only the very first few seconds change! Notice that Banner
+  Text ≠ First Spoken Line on every option, with zero spoilers
+
+  Style 1 — Emotional Climax Cold Open
+
+  • Frame 1 Visual Dim, cool hospital corridor at night — Nethmi sitting alone on the blue bench
+  lowering her phone after being refused, slow dramatic push-in.
+  • On-Screen Banner හැමෝම හිටියා... ඒත් අවසානයේ තනියම! (Everyone was there... yet alone at the end!)
+  • First Spoken Line හැමෝම වෙනුවෙන් හිටපු ඇයට, තමන්ගේම දවසේදී මොකද වුණේ
+  • (Cuts right into Scene 1 — Nethmi's intro & bedroom scene.)
+
+  Style 2 — Crystal-Clear Curiosity Question Hook ⭐ (Recommended — Matches Your Exact Opening!)
+
+  • Frame 1 Visual Twilight bedroom — Nethmi seated quietly by the window as her phone lights up
+  repeatedly on the bed, warm-to-cool lighting shift.
+  • On-Screen Banner හැමෝම සතුටු කරන්න ගියොත්... (If you try to please everyone...)
+  • First Spoken Line හැමෝම සතුටු කරන්න ගිය ඇයගේ ජීවිතයට අවසානයේ මොකද වුණේ
+  • (Flows directly into Nethmi's intro & bedroom scene.)
+
+  Style 3 — Visual Mystery  Action Detail Hook
+
+  • Frame 1 Visual Dramatic close-up of a wooden bedroom door clicking shut + a smartphone screen
+  vibrating non-stop on a bed (අමායා — Missed Call (3)), no face revealed yet.
+  • On-Screen Banner එදා ඇය එක කෝල් එකක්වත් ගත්තේ නැහැ... (That day she didn't answer a single call...)
+  • First Spoken Line වෙනදා හැමෝටම මුලින්ම උත්තර දෙන ඇය, එදා දොර වහගෙන නිහඬ වුණේ ඇයි
+  • (Reveals Nethmi on the bed and flows straight into Scene 1.)
+  ──────
+  Which hook style would you like Style 1, Style 2 (Recommended), Style 3, or All 3 Styles
+  (Once you choose, I'll show the Final Pre-Production Validation Checklist!)
+
+────────────────────────────────────────────────────────────
+ Style 2
+
+▸ Thought for 19s, 192 tokens
+
+
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    🎬 SINHALA MOTIVATION STUDIO · STAGE 710
+    [███████▌░░] 75%    ⏳ Est. time left (this step)  1 min
+    ▶ Current Step Final Pre-Production Validation (`Style 2` selected)
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  ✅ Final Pre-Production Validation Checklist
+
+   # │ Production     │ Locked Specification                                          │ Status
+     │ Gate           │                                                               │
+  ───┼────────────────┼───────────────────────────────────────────────────────────────┼─────────────
+   1 │ Format &       │ 169 Horizontal YouTube Long-Form (1920×1080, 30fps, H.264   │ ✅ Ready
+     │ Resolution     │ yuv420p)                                                      │
+   2 │ Target         │ Natural length ~7 min 30 sec (8 scenes + 4s mid-intro         │ ✅ Ready
+     │ Duration       │ branding bumper)                                              │
+   3 │ Locked         │ char_nethmi (office_wear + home_everyday) · char_amaya        │ ✅ Locked
+     │ Characters (5) │ (office_wear) · char_wimalasiri (home_sarong) · char_teacher  │
+     │                │ (saree_teal) · bg_young_12 Sanduni (blazer_office)            │
+   4 │ Fixed          │ loc_01_nethmi_living_room · loc_02_nethmi_study_bedroom ·     │ ✅ Verified
+     │ Locations (5)  │ loc_04_nethmi_home_garden_gate · loc_17_office_workplace ·    │
+     │                │ loc_19_hospital_clinic (saved permanently into locations for │
+     │                │ future reuse)                                                 │
+   5 │ Hook Style     │ Zero-Spoiler Curiosity Hook · Banner (හැමෝම සතුටු කරන්න ගියොත්...) ≠  │ ✅ Verified
+     │ (Style 2)      │ Spoken Line 1 (හැමෝම සතුටු කරන්න ගිය ඇයගේ ජීවිතයට අවසානයේ මොකද වුණේ)     │
+   6 │ Pacing & Mid-  │ 2–3s visual events, zero static poses  3.0s                  │ ✅ Verified
+     │ Video Re-Hook  │ (idlewalktalkemphasis motion), organic Mid-Video Re-Hook   │
+     │                │ (100%→115% zoom punch on Amaya's hospital refusal), 350ms     │
+     │                │ pre-payoff emotional pause                                    │
+   7 │ Branding &     │ Think For A Second (channel-logo.jpg + channel-banner.jpg)    │ ✅ Verified
+     │ Ending         │ ~4s Subscribe Bumper placed right after Nethmi's bedroom      │
+     │                │ thought; clean emotional ending on ඒ තමයි ඔයා. හිතලා බලන්න. (no  │
+     │                │ subscribe outro at end)                                       │
+   8 │ Sinhala        │ Noto Sans Sinhala  Abhaya Libre, lineHeight 1.5,            │ ✅ Verified
+     │ Typography     │ letterSpacing 0, phrase-boundary chunking (4–7 words), max 1 │
+     │ Safety         │ gold highlight keyword per line, zero clipped ispillapapilla │
+   9 │ Full-Bleed     │ 100% edge-to-edge textured animated art (zero outer           │ ✅ Verified
+     │ Anti-Border &  │ bordersletterboxing); procedural ambientSFX + emotional BGM │
+     │ Broadcast      │ bed mastered at -14 LUFS  = -1.5 dBTP  48kHz (voiceover    │
+     │ Audio          │ synthesis deferred)                                           │
+  ──────
+  Do you give your Final Validation on everything above so we can move to Stage 8 (Model & Power
+  Level Confirmation)
+
+────────────────────────────────────────────────────────────
+ yes all good
+
+▸ Thought for 10s, 383 tokens
+
+
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    🎬 SINHALA MOTIVATION STUDIO · STAGE 810
+    [████████░░] 80%    ⏳ Est. time left (this step)  1 min
+    ▶ Current Step Pre-build Model & Power Level Confirmation
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Everything is validated — I am about to start creating the video!
+
+  Before I begin building the 5 reusable Sri Lankan Remotion locations, animating all 8 scenes (~7
+  min 30 sec, 169), rendering the video, and generating the thumbnail & publishing pack, please
+  confirm your preferred Model and Power  Effort Level
+
+  • Current Model Gemini 4 Neon (Medium)
+  • Available Power Levels Low · Medium · High · XHigh
+  • Honest Recommendation High (or keeping Medium is also solid) — since this is a rich, multi-
+  scene ~7 min 30 sec 169 emotional story where we are also building 5 permanent reusable Sri
+  Lankan location backdrops (loc_01, loc_02, loc_04, loc_17, loc_19) for the first time, High gives
+  the best visual craft and attention to every scene's details.
+  ──────
+  Please confirm your chosen Model  Power Level (or switch it in your selector if you'd like) and
+  reply go to start Stage 9!
+
+────────────────────────────────────────────────────────────
+ i switched to neon high
+
+○ Thought for 2m 56s (Rendering dependencies are initializing successfully in the background. Proc...)
+● Explored 3 files (art-direction-and-remotion.md, expressions-poses-and-moods.md, props-and-every...)
+● Ran (node -v; npm -v; ffmpeg -version  Select-Object -First 2; python --version) failed
+… 28 more actions (22 edits, 6 commands) …
+● Edited 1 file (publish-pack.md)
+● Checked 1 task (task-124) (ctrl+o to expand)
+
+
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    🎬 SINHALA MOTIVATION STUDIO · STAGE 910
+    [████████▌░] 85%    ⏳ Est. time left (Stage 9) ~4–6 min
+    ▶ Current Step Built all 5 reusable Sri Lankan locations, 8 animated Remotion scenes, Think For
+    A Second mid-intro bumper, and -14 LUFS broadcast audio master — rendering thumbnail & key QA
+    frames next!
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Quick live update while Remotion finishes downloading its headless renderer and renders the
+  thumbnail
+
+  • ✅ 5 Permanent Reusable Locations built & registered (loc_01, loc_02, loc_04, loc_17, loc_19)
+  • ✅ Broadcast Audio Mastered (48kHz, -14.05 LUFS, -2.50 dBTP, with synced emotional BGM, SFX
+  beats, and the 350ms pre-payoff pause)
+  • ✅ 8-Scene Episode + 4s Think For A Second Subscribe Bumper + Programmatic Thumbnail compiled
+  with 0 TypeScript errors
+  • ✅ Publishing Pack (publish-pack.md) prepared for YouTube & Facebook
+  • ⏳ Now running Rendering thumbnail.png → visual QA inspection → full 169 (1920×1080, 30fps) H.
+  264 video render!
+
+● Checked 1 task (task-124) (ctrl+o to expand)
+
+  Remotion's renderer download is at 90% (76.3  85.2 MB) — waiting for thumbnail.png to finish
+  rendering so I can inspect it before starting the full video render!
+
+○ Thought for 1m 18s (Initial estimation reveals an unacceptably slow render time of nearly fifty...)
+● Explored 1 file (thumbnail.png)
+● Ran (New-Item -ItemType Directory -Force -Path .qa-frames  Out-Null; npx remotion still srci...)
+… 13 more actions (8 reads, 4 edits, 1 command) …
+● Edited 3 files (loc_19_hospital_clinic.tsx, Episode.tsx, SinhalaCaption.tsx)
+● Ran 3 commands, checked 1 task (npx remotion render srcindex.ts Long-Every...) (ctrl+o to expand)
+
+▸ Thought for 15s, 428 tokens
+
+
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    🎬 SINHALA MOTIVATION STUDIO · STAGE 910
+    [█████████░] 90%    ⏳ Est. time left (full 7m 34s 1080p render) ~13 min
+    ▶ Current Step Rendering 169 Full-HD (1920×1080, 30fps) H.264 master video (`~1,000  13,620`
+    frames)
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Visual QA on the programmatic thumbnail and 6 key episode frames passed after a quick polish
+  round
+
+  • ✅ Refined Nethmi, Amaya, and Sanduni's office_wear blazers so all three wear distinct tailored
+  Sri Lankan office blazers (navy  warm amber  deep burgundy) over crisp light blouses.
+  • ✅ Adjusted the hospital ward plaque (වාට්ටුව 03 · රෝගී අංශය), noticeboard padding, and Scene 5 1.15×
+  Re-Hook badge anchoring so zero text clips during zoom punches.
+  • ✅ Polished outHemoma Sathutu Karanna Giya Nethmithumbnailsthumbnail.png so හැමෝම සතුටු කරන්න ගිය
+  sits cleanly on one line above ඇයට මොකද වුණේ with instant mobile readability.
+  • ⏳ The full 7 min 34 sec (1920×1080, 30fps, -14.05 LUFS) master video is now actively rendering
+  (~16 fps). I'll notify you as soon as the final MP4 finishes and run final delivery!
+
+● Checked 1 task (task-162) (ctrl+o to expand)
+
+
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    🎬 SINHALA MOTIVATION STUDIO · STAGE 910
+    [█████████▎] 93%    ⏳ Est. time left (render) ~9 min
+    ▶ Current Step Rendering 169 Full-HD master video (`5,140  13,620` frames · 38% encoded)
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Rendering is running smoothly at ~15.4 framessec with ~9 minutes remaining. I'll notify you as
+  soon as the final MP4 is ready!
+
+○ Thought for 33.4s (Visual inspection of the rendered frames confirms the office and hospital sce...)
+● Ran (ffprobe -v error -show_entries format=duration,size -show_entries stream=codec_name,width,h...)
+● Explored 2 files (mp4-check-office.png, mp4-check-hospital.png)
+● Ran (Remove-Item -Recurse -Force .qa-frames -ErrorAction SilentlyContinue) (ctrl+o to expand)
+
+
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    🎬 SINHALA MOTIVATION STUDIO · STAGE 1010
+    [██████████] 100%    ⏳ Est. time left 0 min
+    ▶ Current Step All assets rendered, QA-verified & ready for upload!
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  📦 Final Deliverables (Think For A Second · 169 Full-HD)
+
+  • 🎬 Master Video (1920×1080, 30fps, 7m 34s, 125.4 MB, H.264 + 48kHz Stereo AAC -14.05 LUFS)
+      • outHemoma Sathutu Karanna Giya NethmiHemoma Sathutu Karanna Giya Nethmi - YT.mp4
+  • 🖼️ Programmatic YouTube Thumbnail (1280×720)
+      • outHemoma Sathutu Karanna Giya Nethmithumbnailsthumbnail.png
+  • 📝 Unified YouTube & Facebook Publishing Pack (Titles, Descriptions, Chapters, Tags, Pinned
+  Comment)
+      • outHemoma Sathutu Karanna Giya Nethmipublish-pack.md
+
+
+  🌍 Permanent Universe Updates Saved for All Future Episodes
+
+  • Channel Branding Locked Think For A Second logo & cover banner saved in
+  .agentsskillssinhala-motivationreferencesoutro-and-branding.md
+  • Cast Updated Added office_wear to Nethmi (char_nethmi) and Amaya (char_amaya), and permanently
+  created & locked Sanduni (bg_young_12) in
+  .agentsskillssinhala-motivationcharactersregistry.json
+  • 5 Reusable Sri Lankan Locations Built & Registered loc_01_nethmi_living_room,
+  loc_02_nethmi_study_bedroom, loc_04_nethmi_home_garden_gate, loc_17_office_workplace, and
+  loc_19_hospital_clinic saved in .agentsskillssinhala-motivationlocationsSceneBackdrop.tsx
+
+  🟢 it's done D
+
+────────────────────────────────────────────────────────────
+ CUsersKHThiDownloads1.ogg CUsersKHThiDownloads3.ogg
+    CUsersKHThiDownloads2.ogg Gemini, this is the voices of my
+    friend. In here, my friend's asking for changes. So first,
+    understand the voices, translate it and get it to English version.
+    So it will be helpful to understand what exactly we need to do.
+    Then check what are these requirements are. Then understand what
+    are the changes. So also if we need to update our skill, do it.
+    Also, after updating our skin, make sure to re-render our video
+    using this new update and new requirement. Also, make sure if you
+    are going to do a main change, such as animation change to our
+    whole universe, so make sure to store it in this case permanently
+    so the mistake will never happen again. So yeah, that's all for
+    now. Go ahead. first of all i updated my remotion prompts in another chat also read skill again so
+  you will understand the changes and improvement i have made
+
+○ Thought for 2m 39s (Targeted cleanup of unused component imports ensures strict type-checking co...)
+● Explored 4 files (1.ogg, 2.ogg, 3.ogg, +1)
+● Ran (Get-ChildItem -Recurse .agentsskillssinhala-motivation -File  Sort-Object LastWriteTim...)
+● Explored 2 files (art-direction-and-remotion.md, render-svg.mjs)
+● Edited 7 files (render-svg.mjs, CharacterSvg.tsx, loc_02_nethmi_study_bedroom.tsx, +4)
+● Ran (npx tsc --noEmit; New-Item -ItemType Directory -Force -Path .qa-v2 ...) (ctrl+o to expand)
+
+
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    🎬 SINHALA MOTIVATION STUDIO · SKILL v2.1 + FRIEND CHANGES
+    [██████░░░░] 60%    ⏳ Est. time left (QA preview frames) ~20 sec
+    ▶ Current Step Permanently upgraded skill & character rig — rendering 6 Scene 1 QA frames
+    before full video re-render
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  🎙️ English Translation of Your Friend's 3 Voice Notes (Changes Before the Think For A Second
+  Subscribe Bumper)
+
+  • Voice 1 (1.ogg) — Opening & Desk Sequence
+      1. During the opening question (හැමෝම සතුටු කරන්න ගිය ඇයගේ ජීවිතයට අවසානයේ මොකද වුණේ), Nethmi runs crying
+      from the living room into her bedroom, shuts the door behind her holding her phone, sits down
+      on her bed, and places her phone aside.
+      2. Keep the bright living room scene showing her good qualities exactly as it is.
+      3. Then, for the unanswered ringing phone part she gets up off the bed with her phone, walks
+      over to a chair at her study table (adding a chair beside the table!), sits down, places her
+      phone on the table, and stares quietly outside the window while ignoring the ringing phone —
+      then rests her head down on the table.
+  • Voice 2 (2.ogg) — Walking Back to Bed
+      • After resting her head on the table while the phone keeps ringing unanswered, she stands up
+      from the chair (leaving the phone behind on the table), walks back over to her bed, and lies
+      down on the bed.
+  • Voice 3 (3.ogg) — Final Close-Up Beat Before Subscribe Bumper
+      • Once she lies down on the bed, show her with her eyes open at first, and right at the very
+      last moment before the Think For A Second Subscribe bumper, she slowly closes her eyes.
+
+  ──────
+  🌍 Permanent Universe-Wide Skill Upgrades Saved (v2.1)
+
+  I also re-read your updated SKILL.md and art-direction-and-remotion.md, and permanently upgraded
+  the entire universe so characters never stiffly stand in front of furniture again
+
+  • .agentsskillssinhala-motivationcharactersrender-svg.mjs &
+  .agentsskillssinhala-motivationcharactersCharacterSvg.tsx Permanently added native pose
+  (standing  running  sitting  head_on_desk  lying_down), animated expression=tearful
+  (teardrops), smooth eyesClosedProgress (0..1), propOverride, and motion=run.
+  • .agentsskillssinhala-motivationlocationsloc_02_nethmi_study_bedroom.tsx Permanently added a
+  matching wooden study chair beside Nethmi's study table.
+  • .agentsskillssinhala-motivationSKILL.md,
+  .agentsskillssinhala-motivationreferencesexpressions-poses-and-moods.md, &
+  .agentsskillssinhala-motivationreferencesart-direction-and-remotion.md Locked the Physical
+  Action Fidelity Law permanently.
+
+  Checking the 6 newly rendered Scene 1 QA frames next, then re-rendering the full 169 master
+  video!
+
+────────────────────────────────────────────────────────────
+ CUsersKHThiDownloads3.ogg CUsersKHThiDownloads2.ogg CUsersKHThiDownloads1.ogg these
+  are my friends auidos. so do the work, i will go and sleep.
+
+● Checked 1 task (task-215) (ctrl+o to expand)
+
+  Good night, sleep well! I'll visually verify all 6 upgraded Scene 1 frames as soon as they finish,
+  polish anything needed, and re-render the full 169 master video so it's ready for you when you
+  wake up! 🌙✨
+
+○ Thought for 36.5s (Visual analysis confirms correct positioning in both frames without clipping...)
+● Explored 6 files (01-run-crying.png, 02-sit-bed.png, 03-sit-chair.png, +3)
+● Edited 3 files (CharacterSvg.tsx, render-svg.mjs, Episode.tsx)
+● Ran (npx remotion still srcindex.ts Long-EveryoneHappy .qa-v204-head-desk.png --frame=1140;...)
+● Explored 2 files (04-head-desk.png, 06-bed-closed.png)
+● Ran 2 commands (Remove-Item -Recurse... · npx remotion render ...) (ctrl+o to expand)
+
+
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    🎬 SINHALA MOTIVATION STUDIO · RE-RENDERING v2.1 MASTER
+    [████████▌░] 85%    ⏳ Est. time left (full 7m 34s 1080p render) ~15 min
+    ▶ Current Step All 6 upgraded Scene 1 QA frames verified — re-rendering full 169 H.264 master
+    video
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Visual QA on all 6 upgraded Scene 1 frames passed cleanly (including fixing braid alignment on
+  head_on_desk and removing SVG viewport clipping on lying_down). The full 169 (1920×1080, 30fps,
+  7m 34s) master video is now re-rendering in the background!
+
+● Checked 1 task (task-242) (ctrl+o to expand)
+
+
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    🎬 SINHALA MOTIVATION STUDIO · RE-RENDERING v2.1 MASTER
+    [█████████▌] 95%    ⏳ Est. time left (render) ~2–3 min
+    ▶ Current Step Rendering upgraded 169 master video (`11,181  13,620` frames · 82% encoded)
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Almost there — 82% complete and finishing in ~2–3 minutes!
+
+● Ran (ffprobe -v error -show_entries format=duration,size -show_entries stre...) (ctrl+o to expand)
+
+
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    🎬 SINHALA MOTIVATION STUDIO · v2.1 RE-RENDER COMPLETE
+    [██████████] 100%    ⏳ Est. time left 0 min
+    ▶ Current Step Upgraded skill, character rigs, Scene 1 choreography & full 169 master video
+    verified!
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Welcome back! Everything your friend asked for in 1.ogg, 2.ogg, and 3.ogg has been implemented,
+  permanently stored in your skill universe (v2.1), visually verified, and fully re-rendered
+
+  ✅ What Changed in the Re-Rendered Video (000 – 055, Before the Think For A Second Subscribe
+  Bumper)
+
+  1. Opening Question (000 – 008.5) Nethmi runs crying from the living room holding her phone,
+  shuts her bedroom door, sits on her bed, and sets her phone aside.
+  2. Good Qualities (008.5 – 023.5) Kept the bright, warm living room sequence with Wimalasiri &
+  Amaya intact.
+  3. Unanswered Phone at the Study Desk (023.5 – 041.5) Nethmi gets off the bed with her phone,
+  walks to the new wooden chair at her study table, sits down, places her phone on the desk, stares
+  out the window ignoring the ringing phone, and then rests her head down on the table while it
+  keeps ringing.
+  4. Walking Back to Bed & Slowly Closing Eyes (041.5 – 055.0) Leaving the phone behind on the
+  table, she stands up, walks back to her bed, lies down on the pillow with her eyes open, and right
+  before the Think For A Second Subscribe Bumper (055 – 059), her eyes slowly close.
+  5. Also Upgraded Scenes 5 & 6 Nethmi now sits naturally (pose=sitting) on the blue hospital
+  waiting bench instead of standing in front of it.
+
+  📦 Final Updated Files
+
+  • 🎬 Re-Rendered Master Video (1920×1080, 30fps, 7m 34s, 125.0 MB, H.264 + 48kHz AAC -14.05 LUFS)
+      • outHemoma Sathutu Karanna Giya NethmiHemoma Sathutu Karanna Giya Nethmi - YT.mp4
+  • 🖼️ Programmatic Thumbnail (1280×720)
+      • outHemoma Sathutu Karanna Giya Nethmithumbnailsthumbnail.png
+  • 📝 Unified YouTube & Facebook Publishing Pack
+      • outHemoma Sathutu Karanna Giya Nethmipublish-pack.md
+
+
+  🌍 Permanent Universe Skill Upgrades Saved (So This Never Happens Again)
+
+  • .agentsskillssinhala-motivationcharactersrender-svg.mjs &
+  .agentsskillssinhala-motivationcharactersCharacterSvg.tsx — native pose (standing  running 
+  sitting  head_on_desk  lying_down), animated tearful teardrops, smooth eyesClosedProgress (0..1),
+  propOverride, and motion=run
+  • .agentsskillssinhala-motivationlocationsloc_02_nethmi_study_bedroom.tsx — permanently
+  includes the wooden study chair beside Nethmi's desk
+  • .agentsskillssinhala-motivationSKILL.md,
+  .agentsskillssinhala-motivationreferencesexpressions-poses-and-moods.md, &
+  .agentsskillssinhala-motivationreferencesart-direction-and-remotion.md — Physical Action
+  Fidelity Law (v2.1) permanently locked
+
+  🟢 it's done D
+
+────────────────────────────────────────────────────────────
+ CUsersKHThiDownloads4.ogg CUsersKHThiDownloads3.ogg CUsersKHThiDownloads2.ogg
+  CUsersKHThiDownloads1.ogg CUsersKHThiDownloads6.ogg CUsersKHThiDownloads5.ogg
+
+  these are voices my friend send me asking other changes , these voices could be unclear, first read
+  all voices 1 to 6. these are the correct order she send me, starting from 1.ogg to 6.ogg. then try
+  to understand these voices. find required changes, required improvment, and then you need to
+  rerender video based on the changes (if changes take effect at the video), also if the skill need to
+  be changes, the changes she aks for maybe will important to the future videos so if there is any
+  skill update required do it.
+
+○ Thought for 1m 50s (Type checking via compiler flags ensures structural integrity before launchi...)
+● Explored 7 files (1.ogg, 2.ogg, 3.ogg, +4)
+● Edited 10 files (registry.json, render-svg.mjs, CharacterSvg.tsx, +7)
+● Ran (npx tsc --noEmit; New-Item -ItemType Directory -Force -Path .qa-v3 ...) (ctrl+o to expand)
+
+
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    🎬 SINHALA MOTIVATION STUDIO · SKILL v2.2 + FRIEND CHANGES (VOICES 1–6)
+    [██████░░░░] 60%    ⏳ Est. time left (QA preview frames) ~20 sec
+    ▶ Current Step Permanently upgraded skill & rigs (v2.2) — rendering 5 Scene 2 & Scene 3 QA
+    preview frames before full re-render
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  🎙️ English Translation of Your Friend's 6 Voice Notes (Post-Subscribe Bumper Scene 2 & Scene 3)
+
+  1. Voice 1 (1.ogg) — Scene 2 Flashback (අතීත මතකය) & Amaya's Call
+      • Change Nethmi's dress and hairstyle for the flashback so it visually feels like the past.
+      • Keep the Amaya call inset screen, and show Nethmi's phone resting on the study table,
+      ringing when Amaya calls → Nethmi walks over, picks up the phone, and holds it up to her ear
+      while talking.
+  2. Voice 2 (2.ogg) — Scene 3 Office (Nethmi Working Seated at Computer)
+      • Nethmi should be sitting in an office chair in front of her computer actively working (not
+      standing in front of the desk!) when Sanduni walks in.
+  3. Voice 3 (3.ogg) — Scene 3 Office (Sanduni Handing Over & Pointing at File)
+      • Sanduni brings her file to Nethmi's desk, places the file on the table, and points with her
+      finger at the written section that needs to be donefixed before saying she has to step out
+      urgently.
+  4. Voice 4 (4.ogg) — Scene 3 (දවසින් දවස මේක සාමාන්‍ය දෙයක් වුණා... — Packing Up)
+      • After finishing all of her work and Sanduni's work, show Nethmi closing up her work, packing
+      her phone & small handbag, and getting ready to head home from the office.
+  5. Voice 5 (5.ogg) — Scene 3 (හැබැයි කවුරුවත් ඇහුවේ නැහැ... + Inner Fears While Leaving)
+      • Show Nethmi with a deeply tired face walking out of the office carrying her bag, and show
+      her two fears as connected thought bubbles coming from her as she walks out thinking.
+  6. Voice 6 (6.ogg) — Step-by-Step Note
+      • Apply these updates first, and we'll review step by step for any further scenes!
+
+  ──────
+  🌍 Permanent Universe-Wide Skill Upgrades Saved (v2.2)
+
+  • .agentsskillssinhala-motivationcharactersregistry.json &
+  .agentsskillssinhala-motivationreferencesmain-characters.md Added Nethmi's flashback_home
+  outfit (pastel mint kurta + deep teal leggings + high ponytail w sky-blue ribbon).
+  • .agentsskillssinhala-motivationcharactersrender-svg.mjs &
+  .agentsskillssinhala-motivationcharactersCharacterSvg.tsx Permanently added pose=phone_ear,
+  pose=sitting_typing, pose=pointing, propOverride=handbag, and hairStyleOverride.
+  • .agentsskillssinhala-motivationlocationsloc_17_office_workplace.tsx Permanently added an
+  ergonomic office swivel chair behind the computer desk.
+  • .agentsskillssinhala-motivationSKILL.md,
+  .agentsskillssinhala-motivationreferencesexpressions-poses-and-moods.md, &
+  .agentsskillssinhala-motivationreferencesart-direction-and-remotion.md Permanently locked the
+  Flashback Visual Distinction Law, PhoneTypingPointing Acting Law, and Connected Thought-Bubble
+  Law.
+
+  Inspecting the 5 rendered Scene 2 & Scene 3 QA frames next, then re-rendering the full 169 master
+  video!
+
+○ Thought for 1m 0s (Evaluating image generation outputs reveals optimal composition in the office...)
+● Explored 5 files (01-flashback-walk.png, 02-phone-ear.png, 03-office-point.png, +2)
+● Edited 1 file (Episode.tsx)
+… 4 more actions (3 reads, 1 command) …
+● Edited 1 file (Episode.tsx)
+● Ran 2 commands (Remove-Item -Recurse... · npx remotion render ...) (ctrl+o to expand)
+
+
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    🎬 SINHALA MOTIVATION STUDIO · RE-RENDERING v2.2 MASTER
+    [████████▌░] 85%    ⏳ Est. time left (full 7m 34s 1080p render) ~13–15 min
+    ▶ Current Step Visual QA passed on all 5 upgraded Scene 2 & Scene 3 frames — re-rendering full
+    169 H.264 master video
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  All 5 upgraded Scene 2 & Scene 3 QA frames passed visual inspection (including adding a realistic
+  foreground office-desk depth layer so Nethmi genuinely sits behind her desk, clearing the desk
+  phone away from her face while packing up, and cleanly spacing her connected thought bubbles as
+  she walks out tiredly). The full 169 (1920×1080, 30fps, 7m 34s) master video is now re-rendering
+  in the background!
+
+● Checked 1 task (task-313) (ctrl+o to expand)
+
+
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    🎬 SINHALA MOTIVATION STUDIO · RE-RENDERING v2.2 MASTER
+    [█████████▎] 93%    ⏳ Est. time left (render) ~5 min
+    ▶ Current Step Rendering upgraded 169 master video (`9,209  13,620` frames · 68% encoded)
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Rendering smoothly — 68% complete with ~5 minutes remaining!
+
+● Ran (ffprobe -v error -show_entries format=duration,size -show_entries stre...) (ctrl+o to expand)
+
+
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    🎬 SINHALA MOTIVATION STUDIO · v2.2 RE-RENDER COMPLETE
+    [██████████] 100%    ⏳ Est. time left 0 min
+    ▶ Current Step All changes from voices 1–6 applied, skill upgraded to v2.2 & full 169 master
+    video verified!
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  ✅ What Changed in the v2.2 Re-Rendered Video (Voices 1.ogg – 6.ogg)
+
+  1. Scene 2 — Flashback (අතීත මතකය · 059 – 144)
+      • Nethmi now wears her new flashback_home outfit (pastel mint kurta + deep teal leggings +
+      high ponytail w sky-blue ribbon) to clearly mark the shift into the past.
+      • Her phone starts resting on the study desk, rings when Amaya calls, and Nethmi walks over,
+      picks it up, and holds it to her ear (pose=phone_ear) while Amaya's call inset stays visible.
+  2. Scene 3 — Office (කාර්යාලය · 144 – 239)
+      • Seated Working Nethmi sits genuinely behind her office desk in the new ergonomic swivel
+      chair typing at her computer (pose=sitting_typing) when Sanduni walks in.
+      • File Handoff & Pointing Sanduni places her open file folder directly onto Nethmi's desk and
+      points with her finger (pose=pointing) at the red-highlighted written section before leaving.
+      • Finishing Work & Packing Up (දවසින් දවස මේක සාමාන්‍ය දෙයක් වුණා...) As golden afternoon light sets
+      in, Nethmi closes up the finished work, packs her phone and neat brown office handbag
+      (propOverride=handbag), and gets ready to head home.
+      • Walking Out Tired + Connected Thought Bubbles (හැබැයි කවුරුවත් ඇහුවේ නැහැ...) Nethmi walks slowly
+      out of the office with a deeply tired expression carrying her handbag, while both inner fears
+      appear as connected thought-cloud bubbles (● ○ 💭) trailing from her head.
+  3. Also Upgraded Scenes 5 & 7 Nethmi now naturally holds her phone up to her ear
+  (pose=phone_ear) during every phone call in the episode!
+
+  📦 Final Updated Files
+
+  • 🎬 Re-Rendered Master Video (1920×1080, 30fps, 7m 34s, 124.4 MB, H.264 + 48kHz AAC -14.05 LUFS)
+      • outHemoma Sathutu Karanna Giya NethmiHemoma Sathutu Karanna Giya Nethmi - YT.mp4
+  • 🖼️ Programmatic Thumbnail (1280×720)
+      • outHemoma Sathutu Karanna Giya Nethmithumbnailsthumbnail.png
+  • 📝 Unified YouTube & Facebook Publishing Pack
+      • outHemoma Sathutu Karanna Giya Nethmipublish-pack.md
+
+
+  🌍 Permanent Universe Skill Upgrades Saved (v2.2)
+
+  • .agentsskillssinhala-motivationcharactersrender-svg.mjs &
+  .agentsskillssinhala-motivationcharactersCharacterSvg.tsx — added pose=phone_ear,
+  pose=sitting_typing, pose=pointing, propOverride=handbag, and hairStyleOverride
+  • .agentsskillssinhala-motivationcharactersregistry.json &
+  .agentsskillssinhala-motivationreferencesmain-characters.md — added Nethmi's permanent
+  flashback_home outfit & high-ponytail style
+  • .agentsskillssinhala-motivationlocationsloc_17_office_workplace.tsx — permanently includes
+  the ergonomic office swivel chair behind the desk
+  • .agentsskillssinhala-motivationSKILL.md,
+  .agentsskillssinhala-motivationreferencesexpressions-poses-and-moods.md, &
+  .agentsskillssinhala-motivationreferencesart-direction-and-remotion.md — locked Flashback
+  Visual Distinction, PhoneTypingPointing Acting, and Connected Thought-Bubble Laws permanently
+
+  🟢 it's done D
